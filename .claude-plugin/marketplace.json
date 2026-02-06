@@ -1,0 +1,21 @@
+{
+  "name": "unity-gamedev-marketplace",
+  "owner": {
+    "name": "TJ Boudreaux",
+    "email": "tj@tjboudreaux.com"
+  },
+  "metadata": {
+    "description": "Unity Game Development Skills for Claude Code - 21 comprehensive skills for Unity development",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "unity-gamedev",
+      "source": "./",
+      "description": "21 Unity game development skills covering Addressables, Behavior Designer, Cinemachine, GAS, NavMesh, VContainer, UniTask, Wwise, mobile optimization, and more",
+      "version": "1.0.0",
+      "category": "development",
+      "tags": ["unity", "gamedev", "c-sharp", "game-development"]
+    }
+  ]
+}
